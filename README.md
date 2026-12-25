@@ -3,7 +3,7 @@
 Dataset URL: https://www.kaggle.com/datasets/colabsss/warehouse-iot-multi-source-operations-data
 Publisher	colabsss
 Date accessed	12/20/2026
-File name: C:\Users\User\OneDrive\Desktop\Year-4\BigData_Analytics\bda_cw2\data\raw
+File name: "C:\Users\User\OneDrive\Desktop\Year-4\BigData_Analytics\bda_cw2\data\raw\warehouse_iot_dataset.csv"
 Licence:https://creativecommons.org/publicdomain/zero/1.0/
 Row count:
 Columns:
